@@ -1,6 +1,6 @@
 # ¡Hola! Soy Carlos Quesada
 
-Desarrollador web frontend en **Sevilla**. Me gusta crear interfaces que se vean bien y que sean claras y cómodas de usar.
+Desarrollador web fullstack en **Sevilla**. Me gusta crear interfaces que se vean bien y que sean claras y cómodas de usar.
 
 🌐 **Portfolio:** [carlosqm.dev](https://carlosqm.dev)
 
