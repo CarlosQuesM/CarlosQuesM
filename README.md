@@ -1,38 +1,27 @@
-¡Hola! Soy Carlos Quesada.
+# ¡Hola! Soy Carlos Quesada
 
-Desarrollo web, apasionado por crear experiencias frontend atractivas y funcionales.
+Desarrollador web frontend en **Sevilla**. Me gusta crear interfaces que se vean bien y que sean claras y cómodas de usar.
 
-###  Tecnologías y herramientas
-- **Lenguajes:**
--Java
--JavaScript
--PHP
+🌐 **Portfolio:** [carlosqm.dev](https://carlosqm.dev)
 
-- **Frontend:**
--HTML5
--CSS
--Astro
+- 💼 Desarrollador Web Junior en **ACEO Internacional Business**: WordPress, PHP, JavaScript, SEO técnico y GEO.
+- 🎓 CFGS Desarrollo de Aplicaciones Web en La Salle FP Online.
 
-- **Desarrollo Backend:**
--Node.js
--Laravel
-- **Bases de datos:** MongoDB, MySQL
-- **Herramientas:**
--Npm
--Git y GitHub
--VS Code - IntelliJ
--Postman
--Docker
+### Tecnologías y herramientas
 
-###  Actualmente aprendiendo
-Siempre estoy buscando mejorar mis habilidades y aprender nuevas tecnologías para crear proyectos impactantes.
+- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, Angular, Astro, WordPress
+- **Backend:** PHP, Laravel, Java, Node.js
+- **Bases de datos:** MySQL, MongoDB
+- **Herramientas:** Git y GitHub, Docker, Postman, npm, VS Code, IntelliJ, Figma
 
----
+### Proyectos destacados
 
-¿Quieres saber más sobre mí o ver mis proyectos? ¡No dudes en contactarme!
+- **[salle-gym](https://github.com/CarlosQuesM/salle-gym):** plataforma de gestión de gimnasios (TFG); me encargué del frontend con Angular y TypeScript. [Ver demo](https://carlosquesm.github.io/salle-gym/)
+- **[portfolio-cqm](https://github.com/CarlosQuesM/portfolio-cqm):** el código de mi portfolio, hecho con Astro.
+- **[carlos-translate](https://github.com/CarlosQuesM/carlos-translate):** recreación del traductor de Google. [Ver demo](https://carlosquesm.github.io/carlos-translate/)
 
-carlosquesadamesonero@gmail.com
+### Contacto
 
-https://www.linkedin.com/in/carlosquesadames/
-
-<!-- Puedes agregar aquí tus redes sociales, portafolio, o cualquier detalle adicional :) -->
+- 📧 carlosquesadamesonero@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/carlosquesadames/)
+- 🌐 [carlosqm.dev](https://carlosqm.dev)
