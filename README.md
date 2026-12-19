@@ -18,7 +18,7 @@ Desarrollador web frontend en **Sevilla**. Me gusta crear interfaces que se vean
 
 - **[salle-gym](https://github.com/CarlosQuesM/salle-gym):** plataforma de gestión de gimnasios (TFG); me encargué del frontend con Angular y TypeScript. [Ver demo](https://carlosquesm.github.io/salle-gym/)
 - **[portfolio-cqm](https://github.com/CarlosQuesM/portfolio-cqm):** el código de mi portfolio, hecho con Astro.
-- **[carlos-translate](https://github.com/CarlosQuesM/carlos-translate):** recreación del traductor de Google. [Ver demo](https://carlosquesm.github.io/carlos-translate/)
+- **[Academia de Criminalística](https://academiacriminalistica.com/):** web real en WordPress para la captación de alumnado; automatización de la gestión de solicitudes y estrategias de SEO y GEO local.
 
 ### Contacto
 
